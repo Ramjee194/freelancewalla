@@ -118,6 +118,12 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
+
+  // Google Search Console Verification
+  verification: {
+    google: 'MZZfx3nzwh3B8ZdZQQt7zAn7UpkK4u9mw7Kf2vmcv_w',
+  },
+
   applicationName: 'FreelanceWalla',
   authors: [{ name: 'FreelanceWalla', url: BASE_URL }],
   generator: 'Next.js',
