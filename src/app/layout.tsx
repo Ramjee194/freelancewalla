@@ -1,3 +1,4 @@
+
 import type { Metadata } from 'next';
 import './globals.css';
 import Navbar from '@/components/layout/Navbar';
@@ -7,13 +8,11 @@ import AppProviders from '@/components/providers/AppProviders';
 const BASE_URL = process.env.NEXT_PUBLIC_APP_URL || 'https://freelancewalla.in';
 
 export const metadata: Metadata = {
-  // ─── Title Strategy: Brand First for Exact Match Authority ──────────────────
   title: {
     default:
       'FreelanceWalla – #1 BPO & Lead Generation Company in India | Official Site',
     template: '%s | FreelanceWalla - BPO & Lead Generation',
   },
-  // ─── Primary Meta ──────────────────────────────────────────────────────────
   description:
     'FreelanceWalla (freelancewalla.in) is India\'s #1 BPO outsourcing and verified lead generation company. Specializing in sales telecalling, 24/7 customer support desk, exclusive B2B & B2C client leads, data entry, and back-office operations from Cyber City Gurugram, India.',
   keywords: [
@@ -60,12 +59,10 @@ export const metadata: Metadata = {
     'Outbound Telecalling',
     'Remote Support Team India',
   ],
-  // ─── Canonical & Base ──────────────────────────────────────────────────────
   metadataBase: new URL(BASE_URL),
   alternates: {
     canonical: BASE_URL,
   },
-  // ─── Favicon / Icons ───────────────────────────────────────────────────────
   icons: {
     icon: [
       { url: '/icon.svg', type: 'image/svg+xml' },
@@ -77,7 +74,6 @@ export const metadata: Metadata = {
       { url: '/logo.png', sizes: '180x180', type: 'image/png' },
     ],
   },
-  // ─── Open Graph ────────────────────────────────────────────────────────────
   openGraph: {
     title:
       'FreelanceWalla – #1 BPO, Telecalling & Customer Support Outsourcing India',
@@ -102,7 +98,6 @@ export const metadata: Metadata = {
     locale: 'en_IN',
     type: 'website',
   },
-  // ─── Twitter Card ──────────────────────────────────────────────────────────
   twitter: {
     card: 'summary_large_image',
     title: 'FreelanceWalla – #1 BPO & Remote Support Platform India',
@@ -112,7 +107,6 @@ export const metadata: Metadata = {
     site: '@FreelanceWalla',
     creator: '@FreelanceWalla',
   },
-  // ─── Robots ────────────────────────────────────────────────────────────────
   robots: {
     index: true,
     follow: true,
@@ -124,11 +118,6 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  // ─── Verification ──────────────────────────────────────────────────────────
-  // Add your Google Search Console verification code below when available
-  // verification: { google: 'YOUR_GOOGLE_SITE_VERIFICATION_TOKEN' },
-
-  // ─── App Info ──────────────────────────────────────────────────────────────
   applicationName: 'FreelanceWalla',
   authors: [{ name: 'FreelanceWalla', url: BASE_URL }],
   generator: 'Next.js',
@@ -143,7 +132,6 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  // ─── Schema.org: Organization ──────────────────────────────────────────────
   const jsonLdOrganization = {
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
@@ -226,7 +214,6 @@ export default function RootLayout({
     },
   };
 
-  // ─── Schema.org: WebSite with SearchAction ─────────────────────────────────
   const jsonLdWebSite = {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
@@ -249,7 +236,6 @@ export default function RootLayout({
     },
   };
 
-  // ─── Schema.org: BreadcrumbList ────────────────────────────────────────────
   const jsonLdBreadcrumb = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -287,7 +273,6 @@ export default function RootLayout({
     ],
   };
 
-  // ─── Schema.org: FAQPage (boosts rich Google SERP results) ────────────────
   const jsonLdFAQ = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -338,7 +323,14 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        {/* Primary Favicon – matches FreelanceWalla brand */}
+        {/* Google AdSense Ownership Verification */}
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1856866204685991"
+          crossOrigin="anonymous"
+        />
+
+        {/* Primary Favicon */}
         <link rel="icon" href="/icon.svg" type="image/svg+xml" />
         <link rel="icon" href="/favicon.ico" sizes="48x48" />
         <link rel="apple-touch-icon" href="/images/logo.png" />
@@ -346,7 +338,7 @@ export default function RootLayout({
         <meta name="theme-color" content="#064E3B" />
         <meta name="msapplication-TileColor" content="#064E3B" />
 
-        {/* JSON-LD Structured Data – all schemas injected together */}
+        {/* JSON-LD Structured Data */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
